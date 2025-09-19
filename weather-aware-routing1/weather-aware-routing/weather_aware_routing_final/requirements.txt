@@ -1,0 +1,9 @@
+geopy
+pandas
+numpy
+openrouteservice
+fuzzywuzzy
+python-Levenshtein
+requests
+pyyaml
+websockets>=10.0

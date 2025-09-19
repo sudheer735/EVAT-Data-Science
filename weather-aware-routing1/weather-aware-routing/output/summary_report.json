@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-09-17T01:30:46.314518",
+  "system_info": {
+    "dataset_records": 29,
+    "api_keys_configured": 0,
+    "routes_generated": 7,
+    "weather_analyses": 3
+  },
+  "dataset_statistics": {
+    "total_records": 29,
+    "unique_locations": 29,
+    "weather_coverage": {
+      "has_temperature": 
