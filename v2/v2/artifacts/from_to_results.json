@@ -1,0 +1,57 @@
+[
+  {
+    "InfrastructureID":"PSP002375",
+    "lat":48.4250236795,
+    "lon":-123.3636385454,
+    "geo_detour_km":14037.4695190906,
+    "base_length":4.0054322738,
+    "severity":0.4605279029,
+    "adjusted_length":4.4665856051,
+    "score":85.0483444202,
+    "label":"PSP002375 (48.425,-123.364)"
+  },
+  {
+    "InfrastructureID":"PSP002215",
+    "lat":48.4271875414,
+    "lon":-123.3631129119,
+    "geo_detour_km":14037.3391808456,
+    "base_length":5.1722034942,
+    "severity":0.4605279029,
+    "adjusted_length":5.7676895014,
+    "score":84.3051338696,
+    "label":"PSP002215 (48.427,-123.363)"
+  },
+  {
+    "InfrastructureID":"PSP002216",
+    "lat":48.4251195662,
+    "lon":-123.3638054045,
+    "geo_detour_km":14037.4382968289,
+    "base_length":5.3216902918,
+    "severity":0.4605279029,
+    "adjusted_length":5.9343870093,
+    "score":82.6057987697,
+    "label":"PSP002216 (48.425,-123.364)"
+  },
+  {
+    "InfrastructureID":"PSP002213",
+    "lat":48.4292849207,
+    "lon":-123.3652388004,
+    "geo_detour_km":14036.8602002092,
+    "base_length":10.3710629631,
+    "severity":0.4605279029,
+    "adjusted_length":11.5651039325,
+    "score":79.5838942387,
+    "label":"PSP002213 (48.429,-123.365)"
+  },
+  {
+    "InfrastructureID":"PSP000336",
+    "lat":48.4275162315,
+    "lon":-123.3659894495,
+    "geo_detour_km":14036.9237656164,
+    "base_length":16.7225112579,
+    "severity":0.4605279029,
+    "adjusted_length":18.6478070182,
+    "score":64.8305198702,
+    "label":"PSP000336 (48.428,-123.366)"
+  }
+]
